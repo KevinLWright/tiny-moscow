@@ -1,0 +1,29 @@
+{
+  "id": "tiny-kevin",
+  "name": "Tiny Kevin",
+  "version": "1.1",
+  "frameWidth": 80,
+  "frameHeight": 160,
+  "visibleHeight": 150,
+  "anchor": {
+    "x": 40,
+    "y": 160
+  },
+  "facing": "right",
+  "master": "master/tiny-kevin-master-clean.png",
+  "gameplayMaster": "master/tiny-kevin-master-150.png",
+  "animations": {
+    "idle": {
+      "spriteSheet": "sprites/tiny-kevin-idle-v1.1.png",
+      "metadata": "sprites/tiny-kevin-idle-v1.1.json",
+      "loop": true,
+      "durationsMs": [
+        1700,
+        100,
+        2200
+      ]
+    }
+  },
+  "licensing": "pending",
+  "gameplayScaleStatus": "provisional"
+}
